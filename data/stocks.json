@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T05:11:29+00:00",
-  "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+  "generatedAt": "2026-12-18T08:20:56+00:00",
+  "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
   "investorTradingUpdatedAt": "2026-12-17T16:26:59+00:00",
   "consensusUpdatedAt": "2026-12-12T11:59:00+00:00",
   "stocks": [
     {
       "code": "005930",
       "name": "삼성전자",
-      "price": 177800,
+      "price": 177900,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -30,7 +30,7 @@
         "investor": "https://m.stock.naver.com/api/stock/005930/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=005930"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": 1899607,
@@ -60,7 +60,7 @@
     {
       "code": "000660",
       "name": "SK하이닉스",
-      "price": 1217000,
+      "price": 1222000,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PBR",
       "annual": {
@@ -82,7 +82,7 @@
         "investor": "https://m.stock.naver.com/api/stock/000660/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=000660"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": 207223,
@@ -112,7 +112,7 @@
     {
       "code": "009150",
       "name": "삼성전기",
-      "price": 976000,
+      "price": 980000,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -134,7 +134,7 @@
         "investor": "https://m.stock.naver.com/api/stock/009150/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=009150"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": 33881,
@@ -164,7 +164,7 @@
     {
       "code": "005380",
       "name": "현대차",
-      "price": 274750,
+      "price": 273000,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -186,7 +186,7 @@
         "investor": "https://m.stock.naver.com/api/stock/005380/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=005380"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": -67827,
@@ -216,7 +216,7 @@
     {
       "code": "012330",
       "name": "현대모비스",
-      "price": 416500,
+      "price": 414000,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -238,7 +238,7 @@
         "investor": "https://m.stock.naver.com/api/stock/012330/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=012330"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": 26481,
@@ -268,7 +268,7 @@
     {
       "code": "062040",
       "name": "산일전기",
-      "price": 142300,
+      "price": 141700,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -290,7 +290,7 @@
         "investor": "https://m.stock.naver.com/api/stock/062040/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=062040"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": 105492,
@@ -320,7 +320,7 @@
     {
       "code": "010120",
       "name": "LS ELECTRIC",
-      "price": 155600,
+      "price": 155400,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -342,7 +342,7 @@
         "investor": "https://m.stock.naver.com/api/stock/010120/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=010120"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": 46232,
@@ -394,7 +394,7 @@
         "investor": "https://m.stock.naver.com/api/stock/011070/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=011070"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": 10110,
@@ -424,7 +424,7 @@
     {
       "code": "329180",
       "name": "HD현대중공업",
-      "price": 276500,
+      "price": 277000,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -446,7 +446,7 @@
         "investor": "https://m.stock.naver.com/api/stock/329180/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=329180"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": -9633,
@@ -476,7 +476,7 @@
     {
       "code": "278470",
       "name": "에이피알",
-      "price": 287500,
+      "price": 285500,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -498,7 +498,7 @@
         "investor": "https://m.stock.naver.com/api/stock/278470/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=278470"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": -4975,
@@ -528,7 +528,7 @@
     {
       "code": "483650",
       "name": "달바글로벌",
-      "price": 142400,
+      "price": 141100,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -550,7 +550,7 @@
         "investor": "https://m.stock.naver.com/api/stock/483650/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=483650"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": -11087,
@@ -580,7 +580,7 @@
     {
       "code": "373220",
       "name": "LG에너지솔루션",
-      "price": 355000,
+      "price": 352000,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PBR",
       "annual": {
@@ -602,7 +602,7 @@
         "investor": "https://m.stock.naver.com/api/stock/373220/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=373220"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": 67700,
@@ -632,7 +632,7 @@
     {
       "code": "003230",
       "name": "삼양식품",
-      "price": 1136000,
+      "price": 1140000,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -654,7 +654,7 @@
         "investor": "https://m.stock.naver.com/api/stock/003230/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=003230"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": -14186,
@@ -684,7 +684,7 @@
     {
       "code": "006400",
       "name": "삼성SDI",
-      "price": 473000,
+      "price": 470000,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PBR",
       "annual": {
@@ -706,7 +706,7 @@
         "investor": "https://m.stock.naver.com/api/stock/006400/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=006400"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": -67856,
@@ -736,7 +736,7 @@
     {
       "code": "105560",
       "name": "KB금융",
-      "price": 138000,
+      "price": 137600,
       "quotedAt": "2026-12-18",
       "defaultMetric": "PER",
       "annual": {
@@ -758,7 +758,7 @@
         "investor": "https://m.stock.naver.com/api/stock/105560/trend?page=1&pageSize=10",
         "consensus": "https://navercomp.wisereport.co.kr/v2/company/c1050001.aspx?cmp_cd=105560"
       },
-      "priceUpdatedAt": "2026-12-18T05:11:29+00:00",
+      "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
       "investorTrading": {
         "date": "2026-12-17",
         "institution": -73722,
