@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T16:10:02+00:00",
+  "generatedAt": "2026-12-19T01:33:32+00:00",
   "priceUpdatedAt": "2026-12-18T08:20:56+00:00",
   "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
-  "consensusUpdatedAt": "2026-12-12T11:59:00+00:00",
+  "consensusUpdatedAt": "2026-12-19T01:33:32+00:00",
   "stocks": [
     {
       "code": "005930",
@@ -13,16 +13,16 @@
       "defaultMetric": "PER",
       "annual": {
         "2026": {
-          "eps": 45451,
-          "bps": 108185
+          "eps": 45308,
+          "bps": 107255
         },
         "2027": {
-          "eps": 73297,
-          "bps": 172012
+          "eps": 72537,
+          "bps": 170022
         },
         "2028": {
-          "eps": 79373,
-          "bps": 240361
+          "eps": 77994,
+          "bps": 237209
         }
       },
       "source": {
@@ -39,23 +39,23 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
-          "eps": 45487,
-          "bps": 108301
+          "eps": 45451,
+          "bps": 108185
         },
         "2027": {
-          "eps": 73631,
-          "bps": 172127
+          "eps": 73297,
+          "bps": 172012
         },
         "2028": {
-          "eps": 80507,
-          "bps": 241263
+          "eps": 79373,
+          "bps": 240361
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:55:39+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:30:00+00:00"
     },
     {
       "code": "000660",
@@ -66,15 +66,15 @@
       "annual": {
         "2026": {
           "eps": 354185,
-          "bps": 562016
+          "bps": 564432
         },
         "2027": {
           "eps": 536534,
-          "bps": 1053208
+          "bps": 1057737
         },
         "2028": {
           "eps": 587443,
-          "bps": 1628059
+          "bps": 1635059
         }
       },
       "source": {
@@ -91,23 +91,23 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
-          "eps": 353926,
-          "bps": 554923
+          "eps": 354185,
+          "bps": 562016
         },
         "2027": {
-          "eps": 532941,
-          "bps": 1040066
+          "eps": 536534,
+          "bps": 1053208
         },
         "2028": {
-          "eps": 586760,
-          "bps": 1606128
+          "eps": 587443,
+          "bps": 1628059
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:57:16+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:31:55+00:00"
     },
     {
       "code": "009150",
@@ -117,16 +117,16 @@
       "defaultMetric": "PER",
       "annual": {
         "2026": {
-          "eps": 22498,
-          "bps": 151992
+          "eps": 22426,
+          "bps": 151539
         },
         "2027": {
-          "eps": 49187,
-          "bps": 199557
+          "eps": 49429,
+          "bps": 199370
         },
         "2028": {
-          "eps": 75400,
-          "bps": 270611
+          "eps": 75742,
+          "bps": 270790
         }
       },
       "source": {
@@ -143,7 +143,7 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
@@ -159,7 +159,7 @@
           "bps": 270611
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:59:00+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:33:32+00:00"
     },
     {
       "code": "005380",
@@ -169,16 +169,16 @@
       "defaultMetric": "PER",
       "annual": {
         "2026": {
-          "eps": 32883,
-          "bps": 465633
+          "eps": 32853,
+          "bps": 464301
         },
         "2027": {
-          "eps": 35434,
-          "bps": 491529
+          "eps": 35419,
+          "bps": 490200
         },
         "2028": {
-          "eps": 39911,
-          "bps": 521555
+          "eps": 39915,
+          "bps": 520169
         }
       },
       "source": {
@@ -195,7 +195,7 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
@@ -211,7 +211,7 @@
           "bps": 521555
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:55:39+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:30:00+00:00"
     },
     {
       "code": "012330",
@@ -247,23 +247,23 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
-          "eps": 40174,
-          "bps": 591310
+          "eps": 40359,
+          "bps": 591337
         },
         "2027": {
-          "eps": 47198,
-          "bps": 632875
+          "eps": 47229,
+          "bps": 632783
         },
         "2028": {
-          "eps": 51185,
-          "bps": 678126
+          "eps": 51215,
+          "bps": 677903
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:57:16+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:31:55+00:00"
     },
     {
       "code": "062040",
@@ -299,7 +299,7 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
@@ -315,7 +315,7 @@
           "bps": 41698
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:59:00+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:33:32+00:00"
     },
     {
       "code": "010120",
@@ -325,11 +325,11 @@
       "defaultMetric": "PER",
       "annual": {
         "2026": {
-          "eps": 3734,
+          "eps": 3729,
           "bps": 16683
         },
         "2027": {
-          "eps": 5598,
+          "eps": 5599,
           "bps": 21342
         },
         "2028": {
@@ -351,7 +351,7 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
@@ -367,7 +367,7 @@
           "bps": 27440
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:55:39+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:30:00+00:00"
     },
     {
       "code": "011070",
@@ -403,7 +403,7 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
@@ -419,7 +419,7 @@
           "bps": 348813
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:57:16+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:31:55+00:00"
     },
     {
       "code": "329180",
@@ -455,7 +455,7 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
@@ -471,7 +471,7 @@
           "bps": 157303
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:59:00+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:33:32+00:00"
     },
     {
       "code": "278470",
@@ -507,23 +507,23 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
-          "eps": 14503,
-          "bps": 22273
+          "eps": 14476,
+          "bps": 22294
         },
         "2027": {
-          "eps": 20673,
-          "bps": 36752
+          "eps": 20733,
+          "bps": 36779
         },
         "2028": {
-          "eps": 26773,
-          "bps": 56619
+          "eps": 26858,
+          "bps": 56575
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:55:39+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:30:00+00:00"
     },
     {
       "code": "483650",
@@ -559,23 +559,23 @@
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
-          "eps": 9846,
-          "bps": 23778
+          "eps": 9815,
+          "bps": 23740
         },
         "2027": {
-          "eps": 13300,
-          "bps": 33969
+          "eps": 13336,
+          "bps": 33976
         },
         "2028": {
-          "eps": 17049,
-          "bps": 47991
+          "eps": 17115,
+          "bps": 48078
         }
       },
-      "consensusUpdatedAt": "2026-12-12T11:57:16+00:00"
+      "consensusUpdatedAt": "2026-12-19T01:31:55+00:00"
     },
     {
       "code": "373220",
@@ -609,14 +609,14 @@
         "foreign": -26868
       },
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
-      "consensusUpdatedAt": "2026-12-12T11:59:00+00:00",
+      "consensusUpdatedAt": "2026-12-19T01:33:32+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
-          "eps": -4719,
+          "eps": -4935,
           "bps": 87700
         },
         "2027": {
@@ -661,10 +661,10 @@
         "foreign": -5944
       },
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
-      "consensusUpdatedAt": "2026-12-12T11:55:39+00:00",
+      "consensusUpdatedAt": "2026-12-19T01:30:00+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
@@ -690,15 +690,15 @@
       "annual": {
         "2026": {
           "eps": 10426,
-          "bps": 311422
+          "bps": 297532
         },
         "2027": {
           "eps": 17518,
-          "bps": 333023
+          "bps": 318170
         },
         "2028": {
           "eps": 28024,
-          "bps": 366085
+          "bps": 349757
         }
       },
       "source": {
@@ -713,10 +713,10 @@
         "foreign": 2982
       },
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
-      "consensusUpdatedAt": "2026-12-12T11:57:16+00:00",
+      "consensusUpdatedAt": "2026-12-19T01:31:55+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
@@ -741,16 +741,16 @@
       "defaultMetric": "PER",
       "annual": {
         "2026": {
-          "eps": 18511,
-          "bps": 179136
+          "eps": 18485,
+          "bps": 181318
         },
         "2027": {
-          "eps": 19505,
-          "bps": 189216
+          "eps": 19723,
+          "bps": 191521
         },
         "2028": {
-          "eps": 20268,
-          "bps": 199443
+          "eps": 20495,
+          "bps": 201873
         }
       },
       "source": {
@@ -765,10 +765,10 @@
         "foreign": -49162
       },
       "investorTradingUpdatedAt": "2026-12-18T16:10:02+00:00",
-      "consensusUpdatedAt": "2026-12-12T11:59:00+00:00",
+      "consensusUpdatedAt": "2026-12-19T01:33:32+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "investors"
+        "mode": "consensus"
       },
       "previousAnnual": {
         "2026": {
