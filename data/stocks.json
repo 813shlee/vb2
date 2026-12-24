@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T08:54:42+00:00",
+  "generatedAt": "2026-12-24T17:10:40+00:00",
   "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
-  "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+  "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
   "consensusUpdatedAt": "2026-12-19T01:33:32+00:00",
   "stocks": [
     {
@@ -32,14 +32,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 1333235,
-        "foreign": 918557
+        "date": "2026-12-24",
+        "institution": 3004961,
+        "foreign": -520470
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -84,14 +84,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 142955,
-        "foreign": 88746
+        "date": "2026-12-24",
+        "institution": 386821,
+        "foreign": -125529
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -136,14 +136,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": -37653,
-        "foreign": -30861
+        "date": "2026-12-24",
+        "institution": 41705,
+        "foreign": 14770
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -188,14 +188,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 75087,
-        "foreign": -46955
+        "date": "2026-12-24",
+        "institution": 84681,
+        "foreign": -14227
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -240,14 +240,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 36138,
-        "foreign": -12352
+        "date": "2026-12-24",
+        "institution": 125670,
+        "foreign": -60045
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -292,14 +292,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": -15512,
-        "foreign": 1035
+        "date": "2026-12-24",
+        "institution": -11095,
+        "foreign": -7797
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -344,14 +344,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 39437,
-        "foreign": -7892
+        "date": "2026-12-24",
+        "institution": 22615,
+        "foreign": 29218
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -396,14 +396,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 9739,
-        "foreign": 360
+        "date": "2026-12-24",
+        "institution": 60483,
+        "foreign": -31807
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -448,14 +448,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 30161,
-        "foreign": -21359
+        "date": "2026-12-24",
+        "institution": 9804,
+        "foreign": -20131
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -500,14 +500,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 39848,
-        "foreign": 15222
+        "date": "2026-12-24",
+        "institution": -10708,
+        "foreign": -22079
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -552,14 +552,14 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 17654,
-        "foreign": -2164
+        "date": "2026-12-24",
+        "institution": -32938,
+        "foreign": -84894
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -604,15 +604,15 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 15381,
-        "foreign": -1365
+        "date": "2026-12-24",
+        "institution": -67112,
+        "foreign": 37157
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "consensusUpdatedAt": "2026-12-19T01:33:32+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -656,15 +656,15 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 432,
-        "foreign": 3830
+        "date": "2026-12-24",
+        "institution": -11942,
+        "foreign": -10750
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "consensusUpdatedAt": "2026-12-19T01:30:00+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -708,15 +708,15 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": -162026,
-        "foreign": 17789
+        "date": "2026-12-24",
+        "institution": -105101,
+        "foreign": 74369
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "consensusUpdatedAt": "2026-12-19T01:31:55+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
@@ -760,15 +760,15 @@
       },
       "priceUpdatedAt": "2026-12-24T08:54:42+00:00",
       "investorTrading": {
-        "date": "2026-12-23",
-        "institution": 62097,
-        "foreign": 530
+        "date": "2026-12-24",
+        "institution": 30145,
+        "foreign": -18992
       },
-      "investorTradingUpdatedAt": "2026-12-23T17:10:38+00:00",
+      "investorTradingUpdatedAt": "2026-12-24T17:10:40+00:00",
       "consensusUpdatedAt": "2026-12-19T01:33:32+00:00",
       "collectionStatus": {
         "state": "fresh",
-        "mode": "price"
+        "mode": "investors"
       },
       "previousAnnual": {
         "2026": {
